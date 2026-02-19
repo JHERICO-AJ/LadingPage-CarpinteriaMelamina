@@ -1,0 +1,25 @@
+Durante el desarrollo de la landing page para una carpintería especializada en melamina, utilicé asistencia para mejorar estructura, estilos y algunos componentes interactivos. A continuación, se detallan los prompts utilizados:
+
+1. Estructura base de la landing:
+Crear la estructura de una landing page moderna para una carpintería de melamina con secciones: Hero, Servicios, Proyectos Destacados, Contacto y Footer. Debe ser responsive y mantener un diseño elegante con colores oscuros y detalles dorados.
+
+2. Mejora del Hero:
+Sugerir mejoras visuales para una sección Hero con imagen de fondo, título llamativo, subtítulo descriptivo y botón de llamada a la acción. Optimizar alineación y espaciado para que no quede oculto debajo del header fijo.
+
+3. Sección de Servicios en cards:
+Generar un diseño de cards en grid para mostrar servicios de carpintería en melamina. Cada card debe tener imagen, título y descripción breve. Agregar efecto hover y animaciones suaves.
+
+4. Proyectos con modal:
+Crear una sección de proyectos destacados donde cada card, al hacer click, abra un modal con imagen ampliada, título y descripción. Debe incluir transición suave y ser adaptable a móviles.
+
+5. Formulario de Contacto:
+Diseñar un formulario moderno con campos: Nombre, Correo o número de contacto, Mensaje. Agregar validación básica y estilos coherentes con el diseño general.
+
+6. Header fijo responsive:
+Optimizar un header fijo con navegación y menú hamburguesa para móvil. Ajustar el espaciado superior del contenido para que las secciones no queden ocultas detrás del header.
+
+7. Footer con información:
+Crear un footer con información de contacto, redes sociales y dirección: Av. J. Manuel Villa Vicencio 317, Cochabamba. Aplicar estilo coherente con el resto del sitio.
+
+8. Ajustes finales de estilo:
+Sugerencias para mejorar tipografía (Bebas Neue para títulos y fuente sans-serif para texto), espaciado, sombras y transiciones para lograr un diseño más profesional.
